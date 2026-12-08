@@ -1,6 +1,6 @@
 # BioStrato 3D
 
-Modèles 3D interactifs pour la 2BAC SVT, par Mohammed Omari : le sarcomère et le passage du chromosome à l'ADN, avec légendes et quiz.
+Modèles 3D interactifs pour la 2BAC SVT, par Mohammed Omari : le sarcomère, le passage du chromosome à l'ADN, la mitochondrie, l'anticorps et la zone de subduction, avec légendes et quiz.
 
 - Page web : https://omarimohamad06-eng.github.io/biostrato-3d/
 - Hors ligne : téléchargez `index.html` et ouvrez-le dans Chrome ou Edge.
